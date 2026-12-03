@@ -17,6 +17,6 @@ Most of my repositories focus on:
 - ML algorithms implemented from scratch
 - End-to-end ML applications with deployment
 - Data Engineering
-- Learning focused Python/C++ projects
+- Rebuilding basic versions of technologies to improve understanding
   
 Hobbies: Gym, Creating things from scratch, UFC, Chess.
